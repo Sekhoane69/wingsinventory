@@ -1,0 +1,18 @@
+{
+  "files": {
+    "main.css": "/wingsinventory/static/css/main.c759c9f1.css",
+    "main.js": "/wingsinventory/static/js/main.2549d2c8.js",
+    "static/js/453.ada142e9.chunk.js": "/wingsinventory/static/js/453.ada142e9.chunk.js",
+    "static/media/what2.jpg": "/wingsinventory/static/media/what2.36c413ec205b11dd145a.jpg",
+    "static/media/what3.jpg": "/wingsinventory/static/media/what3.242476f0cf6c2dd3b469.jpg",
+    "static/media/what1.jpg": "/wingsinventory/static/media/what1.87260883705ed26926be.jpg",
+    "index.html": "/wingsinventory/index.html",
+    "main.c759c9f1.css.map": "/wingsinventory/static/css/main.c759c9f1.css.map",
+    "main.2549d2c8.js.map": "/wingsinventory/static/js/main.2549d2c8.js.map",
+    "453.ada142e9.chunk.js.map": "/wingsinventory/static/js/453.ada142e9.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.c759c9f1.css",
+    "static/js/main.2549d2c8.js"
+  ]
+}
